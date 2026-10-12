@@ -1,0 +1,42 @@
+{
+    "president": {
+        "name": "Conner TipTon",
+        "email": "conner.tipton@louisville.edu",
+        "photo": "conner.png"
+    },
+    "vicePresident": {
+        "name": "Asa Hardin",
+        "email": "asa.hardin@louisville.edu",
+        "photo": "asa.png"
+    },
+    "secretary": {
+        "name": "Brennan Davis",
+        "email": "brennan.davis@louisville.edu",
+        "photo": "brennan.png"
+    },
+    "treasurer": {
+        "name": "Junjie Lin",
+        "email": "junjie.lin@louisville.edu",
+        "photo": "junjie.png"
+    },
+    "captains": [
+        {
+            "position": "SECon Main Captain",
+            "name": "Jesus Ruiz Ramos",
+            "email": "jesus.ruizramos@louisville.edu",
+            "photo": "jesus.png"
+        },
+        {
+            "position": "SECon Open Captain",
+            "name": "Jason Freeman",
+            "email": "jason.freeman@louisville.edu",
+            "photo": "jason.png"
+        },
+        {
+            "position": "VEXU Captain",
+            "name": "Timmy Osbourne",
+            "email": "timmy.osbourne@louisville.edu",
+            "photo": "timmy.png"
+        }
+    ]
+}

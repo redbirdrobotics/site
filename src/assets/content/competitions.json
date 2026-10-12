@@ -1,0 +1,16 @@
+{
+    "competitions": [
+        {
+            "name": "SECon",
+            "description": "The SoutheastCon is an annual conference and competition for engineering students in the southeastern United States. It provides a platform for students to showcase their technical skills, network with professionals, and participate in various competitions and workshops.",
+            "contacts": ["jesus.ruizramos@louisville.edu"],
+            "dates": ["2027-04-15"]
+        },
+        {
+            "name": "VEXU",
+            "description": "VEXU is a robotics competition for university students, where teams design, build, and program robots to compete in various challenges. It promotes STEM education and innovation among college students.",
+            "contacts": ["timmy.osbourne@louisville.edu"],
+            "dates": ["2027-04-22", "2027-04-24"]
+        }
+    ]
+}

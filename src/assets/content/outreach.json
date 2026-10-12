@@ -1,0 +1,22 @@
+{
+    "workshops": [
+        {
+            "name": "Workshop 1",
+            "description": "Description of Workshop 1",
+            "contact": "contact@louisville.edu",
+            "dates": ["2024-01-15", "2024-02-20"]
+        }
+    ],
+    "projects": [
+        {
+            "name": "Project 1",
+            "description": "Description of Project 1",
+            "contact": "contact@louisville.edu"
+        },
+        {
+            "name": "Project 2",
+            "description": "Description of Project 2",
+            "contact": "contact@louisville.edu"
+        }
+    ]
+}
