@@ -4,7 +4,19 @@
 
 ## Submitting Changes
 
-Work on a separate branch and work on one specific section. Create a pull request before submitting changes. Jesus will look it over.
+Work on a separate branch and work on one specific section. Create a pull request before submitting changes. Jesus will look it over. Commits and PRs need to be concise on what they're doing. Ex "more information for about section", "more details for competitiongs". Avoid "changes" and "rewrote all the files".
+
+## Development
+
+You will need to install npm on your system, the rest is handled by it. If on Windows you'll need the installer, for Unix you'll need the install script. Find what you need at [nodejs.org](https://nodejs.org). **Don't upgrade the node version of the project if it asks you to.**
+
+```sh
+npm install # this will pull the requirements
+
+npm run dev # this runs the server for you to view changes at https://localhost:5173
+
+npm run build # this will run the build, use this to make sure there aren't build errors before pushing
+```
 
 ## Structural Plan
 
