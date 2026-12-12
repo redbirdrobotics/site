@@ -2,41 +2,62 @@
     "president": {
         "name": "Conner TipTon",
         "email": "conner.tipton@louisville.edu",
-        "photo": "conner.png"
+        "photo": "conner.png",
+        "quote": "",
+        "major": "Electrical and Computer Engineering",
+        "year": "Junior"
     },
     "vicePresident": {
         "name": "Asa Hardin",
         "email": "asa.hardin@louisville.edu",
-        "photo": "asa.png"
+        "photo": "asa.png",
+        "quote": "",
+        "major": "Mechanical Engineering",
+        "year": "Junior"
     },
     "secretary": {
         "name": "Brennan Davis",
         "email": "brennan.davis@louisville.edu",
-        "photo": "brennan.png"
+        "photo": "brennan.png",
+        "quote": "",
+        "major": "Mechanical Engineering",
+        "year": "Junior"
     },
     "treasurer": {
         "name": "Junjie Lin",
         "email": "junjie.lin@louisville.edu",
-        "photo": "junjie.png"
+        "photo": "junjie.png",
+        "quote": "",
+        "major": "Electrical and Computer Engineering",
+        "year": "Senior"
     },
     "captains": [
         {
             "position": "SECon Main Captain",
             "name": "Jesus Ruiz Ramos",
             "email": "jesus.ruizramos@louisville.edu",
-            "photo": "jesus.png"
+            "photo": "jesus.png",
+            "quote": "",
+            "major": "Computer Science and Engineering",
+            "year": "Senior"
         },
         {
             "position": "SECon Open Captain",
             "name": "Jason Freeman",
             "email": "jason.freeman@louisville.edu",
-            "photo": "jason.png"
+            "photo": "jason.png",
+            "quote": "",
+            "major": "Electrical and Computer Engineering",
+            "year": "Sophomore"
         },
         {
             "position": "VEXU Captain",
             "name": "Timmy Osbourne",
             "email": "timmy.osbourne@louisville.edu",
-            "photo": "timmy.png"
+            "photo": "timmy.png",
+            "quote": "",
+            "major": "Mechanical Engineering",
+            "year": "Junior"
         }
     ]
 }

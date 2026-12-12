@@ -1,6 +1,7 @@
 <script setup>
 import { ref } from 'vue'
 import contentData from '../assets/content/competitions.json'
+import { compileTemplate } from 'vue/compiler-sfc';
 
 const competitions = ref(contentData.competitions)
 </script>
@@ -11,6 +12,8 @@ const competitions = ref(contentData.competitions)
         <div class="competition" v-for="competition in competitions" :key="competition.name">
             <h2>{{ competition.name }}</h2>
             <p>{{ competition.description }}</p>
+            <p>{{ competition.dates }}</p>
+            <p>{{ competition.captain }}</p>
         </div>
     </div>
 </template>
