@@ -5,7 +5,7 @@ import contentData from '../assets/content/outreach.json'
 const content = ref(contentData)
 </script>
 <template>
-    <div>
+    <section id="outreach">
         <div>
             <h1 id="outreachheader">Outreach</h1>
             <div>
@@ -25,7 +25,7 @@ const content = ref(contentData)
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 </template>
 
 <style scoped>

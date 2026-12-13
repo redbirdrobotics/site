@@ -32,8 +32,12 @@ import About from './components/About.vue'
 
 <style scoped>
 @import "tailwindcss";
+:global(html) {
+	scroll-padding-top: 60px;
+}
+
 nav {
-	@apply flex justify-center gap-4 bg-red-500 text-white py-2;
+	@apply flex sticky top-0 justify-center gap-4 bg-red-500 text-white py-2;
 }
 nav a {
 	@apply text-white no-underline hover:underline;

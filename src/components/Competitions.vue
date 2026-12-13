@@ -7,15 +7,17 @@ const competitions = ref(contentData.competitions)
 </script>
 
 <template>
-    <h1 id="competitionsheader">Competition Teams</h1>
-    <div class="teams">
-        <div class="competition" v-for="competition in competitions" :key="competition.name">
-            <h2>{{ competition.name }}</h2>
-            <p>{{ competition.description }}</p>
-            <p>{{ competition.dates }}</p>
-            <p>{{ competition.captain }}</p>
+    <section id="teams">
+        <h1 id="competitionsheader">Competition Teams</h1>
+        <div class="teams">
+            <div class="competition" v-for="competition in competitions" :key="competition.name">
+                <h2>{{ competition.name }}</h2>
+                <p>{{ competition.description }}</p>
+                <p>{{ competition.dates }}</p>
+                <p>{{ competition.captain }}</p>
+            </div>
         </div>
-    </div>
+    </section>
 </template>
 
 <style scoped>
