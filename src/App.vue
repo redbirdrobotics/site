@@ -7,10 +7,10 @@ import About from './components/About.vue'
 
 <template>
 	<nav>
+		<a href="#about">About</a>
 		<a href="#teams">Teams</a>
 		<a href="#outreach">Outreach</a>
 		<a href="#leadership">Leadership</a>
-		<a href="#about">About</a>
 	</nav>
 	<header>
 		<h1>Redbird Robotics</h1>
@@ -18,10 +18,10 @@ import About from './components/About.vue'
 	</header>
 
 	<body>
+		<About id="about"/>
 		<Teams id="teams"/>
 		<Outreach id="outreach"/>
 		<Leadership id="leadership"/>
-		<About id="about"/>
 	</body>
 
 	<footer>
