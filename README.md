@@ -9,3 +9,5 @@ Built using Node, Vite, Vue, and Tailwindcss. See maintenance instructions at [C
 ## Site Content
 
 All site content is pulled from the content json files in `src/assets/content/` into their respective sections.
+
+testing permissions
